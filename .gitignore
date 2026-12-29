@@ -1,7 +1,32 @@
+# Environments & local config
 .env
+.env.*
+!.env.example
 .venv/
-venv/
+.python-version
+
+# Training data
+svec_training26/
+
+# Build, cache & test outputs
 __pycache__/
-node_modules/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+.pytest_cache/
 test-results/
 playwright-report/
+blob-report/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependency managers
+poetry.lock
+uv.lock
+pyproject.toml
+src/
