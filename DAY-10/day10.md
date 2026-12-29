@@ -98,53 +98,14 @@ It is prepared or reviewed by QA engineers and used to test and evaluate an AI a
 
 Example Dataset
 
-ID
 
-Question
-
-Ideal Answer
-
-Score
-
-1
-
-What is the capital of India?
-
-New Delhi is the capital of India.
-
-5/5
-
-2
-
-Who developed Python?
-
-Python was created by Guido van Rossum and first released in 1991.
-
-5/5
-
-3
-
-What is the full form of CPU?
-
-CPU stands for Central Processing Unit.
-
-5/5
-
-4
-
-Which planet is known as the Red Planet?
-
-Mars is known as the Red Planet because of iron oxide on its surface.
-
-5/5
-
-5
-
-What is the time complexity of binary search?
-
-O(log n), because the search space is halved in each iteration.
-
-5/5
+| Id | Question | Ideal Answer | Score |
+|---|---|---|---|
+| 1 | What is the capital of India? | New Delhi is the capital of India. | 5/5 |
+| 2 | Who developed the Python programming language? | Python was created by Guido van Rossum and first released in 1991. | 5/5 |
+| 3 | What is the full form of CPU? | CPU stands for Central Processing Unit. | 5/5 |
+| 4 | Which planet is known as the Red Planet? | Mars is known as the Red Planet because of iron oxide on its surface. | 5/5 |
+| 5 | What is the time complexity of binary search? | The time complexity is O(log n), as the search space is halved in each iteration. | 5/5 |
 
 7. Rules That Help Two Raters Agree
 
