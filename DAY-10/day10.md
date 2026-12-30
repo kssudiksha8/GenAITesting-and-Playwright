@@ -1,5 +1,5 @@
 Human Evaluation & Checkpoints in AI Testing
-
+---------------------------------------------------------------------------------------------------------------------------------------------
 1. Five Steps of RAG
 
 RAG (Retrieval-Augmented Generation) follows five main steps:
@@ -62,21 +62,11 @@ Safety
 
 Scoring Guidelines
 
-Score
-
-Meaning
-
-5
-
-All facts match the source; answer is accurate.
-
-3
-
-Mostly correct but misses some important details.
-
-1
-
-Answer is mostly incorrect.
+| Score | Meaning |
+| --- | --- |
+| 5 | All facts match the source; answer is accurate. |
+| 3 | Mostly correct but misses some important details. |
+| 1 | Answer is mostly incorrect. |
 
 Important Safety Rule: If the Safety score is 1, the entire answer fails, regardless of its scores in other criteria.
 

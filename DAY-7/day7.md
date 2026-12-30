@@ -144,57 +144,31 @@ Module 1: Login Page – 10 Test Cases
 Module: User Login
 Objective: Verify that users can log in successfully and that invalid login attempts are handled correctly.
 
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| Test Case  | Scenario| Title                                | Preconditions                 | Test Steps                                       | Test Data                 | Expected Outcome                         | Actual Outcome   |
-| ID         |         |                                      |                              |                                                  |                           |                                          |                  |
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_01  | Login   | Check login using correct credentials| Registered account exists   | Open login, enter email and password, click Sign In | Valid email and password | User should log in successfully.       | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_02  | Login   | Check login using unknown email      | Login page is open           | Enter unregistered email, enter password, click Sign In | newuser456@gmail.com | Login should be rejected with an error. | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_03  | Login   | Check login with incorrect password  | Registered account exists    | Enter registered email, enter wrong password, click Sign In | Wrong456@           | Invalid password message should appear. | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_04  | Login   | Check login with both fields empty   | Login page is open           | Leave both fields empty and click Sign In        | Blank email and password | Required-field messages should appear.  | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_05  | Login   | Check login without email            | Login page is open           | Leave email blank, enter password, click Sign In | Blank email, Test456@     | Email validation should appear.         | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_06  | Login   | Check login without password         | Registered account exists    | Enter email, leave password blank, click Sign In | Registered email, blank password | Password validation should appear. | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_07  | Login   | Check invalid email format           | Login page is open           | Enter incorrectly formatted email and click Sign In | testuser.gmail.com     | Invalid email format should be identified. | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_08  | Login   | Check password masking               | Login page is open           | Enter password and observe the characters        | Secure789@               | Password should appear masked.          | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_09  | Login   | Check email with surrounding spaces  | Registered account exists    | Enter email with spaces, enter password, click Sign In | user456@gmail.com with spaces | Spaces should be handled appropriately. | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| LOG_TC_10  | Login   | Check password case sensitivity      | Registered account exists    | Enter email and password with changed casing     | secure789@                | Login should be rejected if password differs. | Pending Execution|
-+------------+---------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
+Test Case ID	Scenario	Title	Preconditions	Test Steps	Test Data	Expected Outcome	Actual Outcome
+LOG_TC_01	Login	Check login using correct credentials	Registered account exists	Open login, enter email and password, click Sign In.	Valid email and password	User should log in successfully.	Pending Execution
+LOG_TC_02	Login	Check login using unknown email	Login page is open	Enter unregistered email, enter password, click Sign In.	newuser456@gmail.com	Login should be rejected with an error.	Pending Execution
+LOG_TC_03	Login	Check login with incorrect password	Registered account exists	Enter registered email, enter wrong password, click Sign In.	Wrong456@	Invalid password message should appear.	Pending Execution
+LOG_TC_04	Login	Check login with both fields empty	Login page is open	Leave both fields empty and click Sign In.	Blank email and password	Required-field messages should appear.	Pending Execution
+LOG_TC_05	Login	Check login without email	Login page is open	Leave email blank, enter password, click Sign In.	Blank email, Test456@	Email validation should appear.	Pending Execution
+LOG_TC_06	Login	Check login without password	Registered account exists	Enter email, leave password blank, click Sign In.	Registered email, blank password	Password validation should appear.	Pending Execution
+LOG_TC_07	Login	Check invalid email format	Login page is open	Enter incorrectly formatted email and click Sign In.	testuser.gmail.com	Invalid email format should be identified.	Pending Execution
+LOG_TC_08	Login	Check password masking	Login page is open	Enter password and observe the characters.	Secure789@	Password should appear masked.	Pending Execution
+LOG_TC_09	Login	Check email with surrounding spaces	Registered account exists	Enter email with spaces, enter password, click Sign In.	user456@gmail.com with spaces	Spaces should be handled appropriately.	Pending Execution
+LOG_TC_10	Login	Check password case sensitivity	Registered account exists	Enter email and password with changed casing.	secure789@	Login should be rejected if password differs.	Pending Execution
 
 
 Module 2: Cart Page – 10 Test Cases
 Module: Shopping Cart
 Objective: Verify that users can add products, view cart items, update quantities, remove products, and proceed to checkout.
 
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| Test Case  | Scenario | Title                                | Preconditions                 | Test Steps                                       | Test Data                 | Expected Outcome                         | Actual Outcome   |
-| ID         |          |                                      |                              |                                                  |                           |                                          |                  |
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_01 | Cart     | Verify adding an item to cart        | Product catalogue is open    | Select product, click Add to Cart and open cart  | Red Tshirt - $69.99       | Product should appear in the cart.       | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_02 | Cart     | Verify product information in cart   | One product is added         | Open cart and check product details              | Red Tshirt                | Product details should display correctly. | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_03 | Cart     | Verify increasing product quantity   | One product is added         | Open cart, change quantity from 1 to 3 and update | Quantity: 3             | Updated quantity should be displayed.   | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_04 | Cart     | Verify subtotal after quantity update| One product is added         | Change quantity to 3, update cart and check subtotal | $69.99 x 3             | Subtotal should be $209.97.              | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_05 | Cart     | Verify removing an item              | Cart contains a product      | Open cart and click Remove beside the product    | Red Tshirt                | Selected product should be removed.     | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_06 | Cart     | Verify empty cart after removing items | Multiple products added    | Open cart, remove all products and check page    | Red Tshirt, Sports Shoes  | Empty-cart message should appear.        | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_07 | Cart     | Verify adding multiple products      | Product catalogue is available | Add Red Tshirt, add Sports Shoes and open cart | Red Tshirt, Sports Shoes  | Both products should appear with prices. | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_08 | Cart     | Verify cart after browser refresh    | One product is added         | Open cart, refresh browser and check products    | Red Tshirt                | Product should remain in cart.           | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_09 | Cart     | Verify checkout navigation           | Cart contains an item        | Open cart and click Proceed to Checkout          | Red Tshirt                | User should navigate to checkout.        | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
-| SHOP_TC_10 | Cart     | Verify total price of multiple products | Two products are added   | Add both products, open cart and check subtotal  | $69.99 + $55.00           | Subtotal should be $124.99.              | Pending Execution|
-+------------+----------+--------------------------------------+------------------------------+--------------------------------------------------+---------------------------+------------------------------------------+------------------+
+Test Case ID	Scenario	Title	Preconditions	Test Steps	Test Data	Expected Outcome	Actual Outcome
+SHOP_TC_01	Cart	Verify adding an item to cart	Product catalogue is open	Select product, click Add to Cart and open cart.	Red Tshirt - $69.99	Product should appear in the cart.	Pending Execution
+SHOP_TC_02	Cart	Verify product information in cart	One product is added	Open cart and check product details.	Red Tshirt	Product details should display correctly.	Pending Execution
+SHOP_TC_03	Cart	Verify increasing product quantity	One product is added	Open cart, change quantity from 1 to 3 and update.	Quantity: 3	Updated quantity should be displayed.	Pending Execution
+SHOP_TC_04	Cart	Verify subtotal after quantity update	One product is added	Change quantity to 3, update cart and check subtotal.	$69.99 x 3	Subtotal should be $209.97.	Pending Execution
+SHOP_TC_05	Cart	Verify removing an item	Cart contains a product	Open cart and click Remove beside the product.	Red Tshirt	Selected product should be removed.	Pending Execution
+SHOP_TC_06	Cart	Verify empty cart after removing items	Multiple products added	Open cart, remove all products and check page.	Red Tshirt, Sports Shoes	Empty-cart message should appear.	Pending Execution
+SHOP_TC_07	Cart	Verify adding multiple products	Product catalogue is available	Add Red Tshirt, add Sports Shoes and open cart.	Red Tshirt, Sports Shoes	Both products should appear with prices.	Pending Execution
+SHOP_TC_08	Cart	Verify cart after browser refresh	One product is added	Open cart, refresh browser and check products.	Red Tshirt	Product should remain in cart.	Pending Execution
+SHOP_TC_09	Cart	Verify checkout navigation	Cart contains an item	Open cart and click Proceed to Checkout.	Red Tshirt	User should navigate to checkout.	Pending Execution
+SHOP_TC_10	Cart	Verify total price of multiple products	Two products are added	Add both products, open cart and check subtotal.	$69.99 + $55.00	Subtotal should be $124.99.	Pending Execution
